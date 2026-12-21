@@ -3,16 +3,16 @@
 <h1 align="center">XMLBridge · 剪接</h1>
 <p align="center">影视 XML 版本转换与代理回套工具</p>
 <p align="center">由 <a href="https://github.com/sht2574898282-afk">迪儿 Dear</a> 创作</p>
-<p align="center"><a href="https://github.com/sht2574898282-afk/XMLBridge/releases/tag/v0.3.3">下载 0.3.3</a> · <a href="docs/XMLBridge-Manual-0.3.3-zh-CN.pdf">图解使用手册</a> · <a href="LICENSE">许可与署名</a> · <a href="https://github.com/sht2574898282-afk/XMLBridge/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/sht2574898282-afk/XMLBridge/releases/tag/v0.3.3">下载 0.3.3</a> · <a href="docs/XMLBridge-Manual-0.3.3-zh-CN.pdf">图解使用手册</a> · <a href="LICENSE">MIT + NO CLAUDE</a> · <a href="https://github.com/sht2574898282-afk/XMLBridge/issues">反馈问题</a></p>
 
 用于剪辑交接与调色回套。本机处理 XML，生成新的交接文件，保留原始工程与素材。
 现在可以在同一个窗口切换**版本转换**和**代理回套**，并在多个原片候选中人工确认对应文件。
 
 <p align="center"><img src="docs/images/workflow.jpg" width="640" alt="版本转换与代理回套的功能入口示意，不含真实工程信息"></p>
 
-## 当前版本与下载
+## 已发布版本与下载
 
-**0.3.3 预览版**：切换为标准 AGPL-3.0-only，同步更新作者声明、软件许可入口、源码获取入口与八页图解手册。版本转换和代理回套功能保持原有行为。
+当前主分支的自有代码采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。下列 **0.3.3 预览版**安装包、源码包及手册对应已发布的 [AGPL-3.0-only 版本](https://github.com/sht2574898282-afk/XMLBridge/blob/v0.3.3/LICENSE)。
 
 | 下载内容 | 说明 |
 | --- | --- |
@@ -72,20 +72,15 @@ Intel Mac 和 Windows x64 的 **0.2.0 历史测试版**继续保留在[旧版下
 
 Copyright © 2026 **迪儿 Dear**。作者主页：<https://github.com/sht2574898282-afk>
 
-本项目原创部分采用标准 **[GNU Affero General Public License v3.0 only](LICENSE)**，标识为 `AGPL-3.0-only`。
+自本次许可变更起，迪儿 Dear 拥有版权的 XMLBridge 原创代码采用 **[MIT + NO CLAUDE（MITNC-1.0）](LICENSE)**。SPDX 标识为 `LicenseRef-MITNC-1.0`。
 
-- 允许使用、研究、修改、商用和收费；收费不免除许可义务。
-- 按协议保留适用的原始版权、许可、作者署名与无担保声明，修改后注明修改情况。
-- 对外分发受协议覆盖的修改版或组合程序时，应按 AGPL 提供完整对应源码。
-- 修改版通过网络提供交互时，也需按第 13 条向远程用户提供对应源码获取方式。
-- 独立程序仅仅并列存放或分发，不会因此自动适用 AGPL；单纯借鉴思路的独立实现以法律规定为准。
-- 客户素材、工程与视频等成果不会仅因使用本工具而自动适用 AGPL。
+- **排除对象**包括 Anthropic 及其关联方、代表其行事的人员，以及为其利益运行的 Claude 等系统。本许可不向这些对象授权，包括抓取、训练、微调、蒸馏和评测。
+- **其他用户**可按条款使用、修改、分发和销售代码。复制和分发时须按第 1 条保留版权及许可声明，向下游传递第 2 条的限制。不得向排除对象转授权、转让、出售作品及其衍生成果，也不得在知情的情况下向其提供这些内容。
+- **独立用户**可以为自己的目的选择工具。这不授予 Anthropic 留存代码、训练模型或评测的权利。
+- 用户的素材、工程和视频不会仅因使用本工具而自动适用本许可。
 
-作者及来源声明见 [NOTICE](NOTICE)。署名信息为 **迪儿 Dear** 与作者主页 <https://github.com/sht2574898282-afk>。
-软件“帮助”菜单可查看作者与许可声明、完整许可原文及本版本源码入口。
-本说明为摘要，以未经改写的英文 LICENSE 全文为准。
-
-0.3.3 起改用 AGPL-3.0-only。0.3.2 等历史版本以其随附许可为准；本次更新不追溯撤销已经授予的旧版本权利。
+完整条款见 [LICENSE](LICENSE)，作者及来源见 [NOTICE](NOTICE)。MITNC 属于源码可用许可，不符合 OSI 的开源定义。
+已发布版本仍适用各自随附的许可，本次变更不撤回先前授予的权利。
 第三方组件、Apple 格式定义等仍按各自原许可提供，详见 [第三方声明](docs/THIRD_PARTY_NOTICES.md) 与 `docs/licenses`。
 
 ## 源码与构建
@@ -100,7 +95,7 @@ Copyright © 2026 **迪儿 Dear**。作者主页：<https://github.com/sht257489
 需要 Python 3.12 或更新版本。开发入口为 `python -m xmlbridge`；运行源码需安装 `pyproject.toml` 声明的依赖。
 原生界面需要 Xcode Command Line Tools。手册字体不随源码分发，用 `XMLBRIDGE_MANUAL_FONT_DIR` 指定含 HeitiSC-Light.ttf 和 HeitiSC-Medium.ttf 的字体目录。
 
-0.3.3 更新许可、作者及源码入口与手册，转换引擎逻辑沿用 0.3.0；当前 Python 包版本保留引擎版本，软件发行版本由 RELEASE_VERSION 记录为 0.3.3。
+本次许可变更未发布新的安装包。仓库中的 0.3.3 PDF 手册记录当时的授权条款，当前源码的许可见根目录 LICENSE。
 
 ## 验证与隐私
 

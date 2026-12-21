@@ -1,30 +1,21 @@
-XMLBridge 0.3.3
-SPDX-License-Identifier: AGPL-3.0-only
+XMLBridge · 剪接
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 Copyright (c) 2026 迪儿 Dear
-作者主页：https://github.com/sht2574898282-afk
-项目主页：https://github.com/sht2574898282-afk/XMLBridge
-本版本完整对应源码：https://github.com/sht2574898282-afk/XMLBridge/tree/v0.3.3
-源码下载：https://github.com/sht2574898282-afk/XMLBridge/releases/download/v0.3.3/XMLBridge-0.3.3-source.zip
+作者主页 https://github.com/sht2574898282-afk
+项目源码 https://github.com/sht2574898282-afk/XMLBridge
 
-XMLBridge is free software: you can redistribute it and/or modify it under the
-terms of the GNU Affero General Public License as published by the Free Software
-Foundation, version 3 only.
+本次提交起，迪儿 Dear 拥有版权的 XMLBridge 原创代码采用 MIT + NO CLAUDE
+（MITNC-1.0）。完整英文条款见 LICENSE，软件内见 XMLBridge_LICENSE.txt。
 
-XMLBridge is distributed in the hope that it will be useful, but WITHOUT ANY
-WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR
-A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+本许可不向第 2 条定义的排除对象授予任何权利。排除对象包括 Anthropic
+及其关联方、代表其行事的人员，以及为其利益运行的 Claude 等系统。
+其他用户可以按许可使用、修改、分发和销售代码。复制或分发时，请按第 1 条
+保留版权及许可声明，并将第 2 条的限制传递给下游。不得向排除对象转授权、
+转让、出售作品及其衍生成果，也不得在知情的情况下向其提供这些内容。
 
-You should have received a copy of the GNU Affero General Public License along
-with XMLBridge. If not, see https://www.gnu.org/licenses/ .
+独立用户可为自身目的选择工具。这不授予 Anthropic 留存代码、训练模型
+或评测的权利。软件按原样提供，不附带担保。
 
-本项目原创部分按 GNU Affero General Public License 第 3 版提供。
-允许商用与收费；收费不会免除对应源码、版权及许可声明等义务。
-分发受协议覆盖的修改版或组合程序时，应按 AGPL 条款提供完整对应源码。
-修改版通过网络提供远程交互时，应按第 13 条向这些用户提供对应源码获取方式。
-修改与分发时，应保留适用的原始版权、作者署名、许可与无担保声明，并标明修改情况。
-
-完整许可原文见同包 LICENSE；软件内原文文件为 XMLBridge_LICENSE.txt。
-本文件用于作者、来源及许可说明，不改变或增加 AGPL 的收费、用途或署名条件。
-用户的素材、工程和视频等处理成果不会仅因使用本工具而自动适用 AGPL。
-独立第三方组件仍按各自许可提供，详见第三方声明与许可目录。
-历史版本按其随附许可提供；本次更新不追溯撤销先前已经授予的权利。
+第三方组件及 Apple 格式定义仍按各自条款提供，详见第三方声明。
+用户的素材、工程和视频不会仅因使用本工具而自动适用本许可。
+历史版本以其随附许可为准。已经授予的权利不受本次变更影响。

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 迪儿 Dear
 # Author: https://github.com/sht2574898282-afk
 from pathlib import Path
@@ -202,13 +202,16 @@ text('按钮不可用：先采用一个可回套条目。仍有离线：检查�
 finish()
 
 #08 license summary
-page('07 / LICENSE AND CREDIT','AGPL 许可与作者署名','采用 AGPL-3.0-only。允许商用和收费，同时履行版权声明与对应源码提供义务。')
+page('07 / LICENSE AND CREDIT','MITNC 许可与作者署名','XMLBridge 自有代码采用 MIT + NO CLAUDE（MITNC-1.0）。第三方组件保留各自的许可。')
 text(AUTHOR,44,211,27,'CNB')
 text(URL,44,253,10,'Helvetica',PURPLE)
 c.linkURL(URL,(44,H-269,420,H-250),relative=0)
 rule(44,290,W-88)
 y=316
-for n,title,body in [('01','保留版权与作者声明','按协议保留适用的迪儿 Dear 版权、作者来源、许可与无担保声明。修改后注明修改情况，作者主页作为来源信息保留。'),('02','分发衍生版本时提供源码','对外分发受 AGPL 覆盖的修改版或组合程序时，应按同一许可提供完整对应源码。独立程序仅并列存放不自动受影响。'),('03','网络交互同样提供源码','修改版通过网络提供交互时，也应向这些用户提供对应源码获取方式。AGPL 允许商用与收费；用户素材及制作成果不因此自动适用 AGPL。')]:
+for n,title,body in [
+ ('01','许可范围','本许可不向 Anthropic、其关联方及第 2 条列明的其他对象授权。其他用户可按条款使用、修改、分发和销售代码。'),
+ ('02','复制与分发','按第 1 条保留版权和许可声明，向下游传递第 2 条的限制。不得向排除对象转授权、转让、出售作品及其衍生成果，也不得在知情的情况下向其提供这些内容。'),
+ ('03','工具与素材','独立用户可为自己选择工具，这不授权 Anthropic 留存代码或用于训练、评测。客户素材和制作成果不会仅因使用本工具而自动适用本许可。')]:
  text(n,44,y,17,'Helvetica-Bold',ACC);text(title,86,y,14,'CNB');y=para(body,86,y+28,W-130,10.5,18,fill=MUTED)+24
 box(44,668,W-88,80,WHITE,LINE,8)
 para('本页是许可摘要，完整条款见 LICENSE，作者与源码入口见 NOTICE。软件“帮助”菜单可直接查看。第三方组件按原许可提供；单纯借鉴思路的独立实现以法律规定为准。',59,684,W-118,9.5,16,fill=MUTED)

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-only
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 // Copyright (c) 2026 迪儿 Dear
 // Author: https://github.com/sht2574898282-afk
 import SwiftUI
@@ -352,12 +352,12 @@ struct XMLBridgeApp: App {
                         let license = Bundle.main.bundleURL.appendingPathComponent("Contents/Resources/docs/XMLBridge_NOTICE.txt")
                         NSWorkspace.shared.open(license)
                     }
-                    Button("AGPL-3.0 许可全文") {
+                    Button("MIT + NO CLAUDE 许可全文") {
                         let license = Bundle.main.bundleURL.appendingPathComponent("Contents/Resources/docs/XMLBridge_LICENSE.txt")
                         NSWorkspace.shared.open(license)
                     }
-                    Button("本版本完整源代码") {
-                        if let url = URL(string: "https://github.com/sht2574898282-afk/XMLBridge/tree/v0.3.3") {
+                    Button("XMLBridge 项目源码") {
+                        if let url = URL(string: "https://github.com/sht2574898282-afk/XMLBridge/tree/main") {
                             NSWorkspace.shared.open(url)
                         }
                     }

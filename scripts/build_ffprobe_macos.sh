@@ -1,5 +1,5 @@
 #!/bin/zsh
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 迪儿 Dear
 # Author: https://github.com/sht2574898282-afk
 set -euo pipefail
